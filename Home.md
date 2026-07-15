@@ -2,24 +2,24 @@
 
 ## Scope
 
-This update covers the complete current test inventory: 1,167 GoogleTest cases, executed on an AVX-512-capable AMD EPYC 9B14 host.
+This update covers the complete current test inventory: 1,581 GoogleTest cases, executed on an AVX-512-capable AMD EPYC 9B14 host.
 
 ## Results
 
 | Result | Count |
 | --- | ---: |
-| Passed | 1,080 |
-| Failed | 87 |
+| Passed | 1,487 |
+| Failed | 94 |
 | Skipped | 0 |
-| Total | 1,167 |
+| Total | 1,581 |
 
 ## Breakdown
 
 | Test tier | Passed | Failed | Skipped | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Regular kernel/filter/support tests | 1,065 | 0 | 0 | 1,065 |
+| Regular kernel/filter/support tests | 1,472 | 7 | 0 | 1,479 |
 | Static-review finding tests | 15 | 87 | 0 | 102 |
-| Total | 1,080 | 87 | 0 | 1,167 |
+| Total | 1,487 | 94 | 0 | 1,581 |
 
 All supported AVX-512 variants executed on this host; no ISA-dependent tests were skipped.
 
