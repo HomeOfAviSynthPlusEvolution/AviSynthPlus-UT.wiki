@@ -2,7 +2,7 @@
 
 ## Scope
 
-This update covers the complete current test inventory: 2,051 test cases, executed on an AVX-512-capable host.
+This update covers the complete current test inventory executed on an AVX-512-capable host.
 
 ## Results
 
