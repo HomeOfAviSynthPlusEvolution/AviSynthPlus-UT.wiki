@@ -8,7 +8,7 @@ This update covers the complete current test inventory executed on an AVX-512-ca
 
 | Result | Count |
 | --- | ---: |
-| Passed | 1,974 |
-| Failed | 92 |
+| Passed | 1,981 |
+| Failed | 85 |
 | Skipped | 0 |
 | Total | 2,066 |
